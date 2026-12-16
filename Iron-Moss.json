@@ -1,0 +1,23 @@
+{
+    "manifest": {
+        "name": "Iron-Moss",
+        "author": "komi._.xd",
+        "version": "1.2.0"
+    },
+    "background": {},
+    "fonts": {},
+    "raws": {},
+    "simple_colors": {
+        "accent": -2924789,
+        "background": -16052467,
+        "background_secondary": -15394024,
+        "mention_highlight": -1531798,
+        "active_channel": -14735068,
+        "input_background": -14735068,
+        "statusbar": -15394024,
+        "blocked_bg": -12625332
+    },
+    "colors": {},
+    "drawable_tints": {},
+    "icons": {}
+}
